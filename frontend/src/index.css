@@ -1,0 +1,5 @@
+/* Reset básico - usando solo Bootstrap para estilos */
+body {
+  margin: 0;
+  padding: 0;
+}
